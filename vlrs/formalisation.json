@@ -61,7 +61,7 @@
       "register": "cellar",
       "url": "https://publications.europa.eu/webapi/rdf/sparql",
       "retrieved": "2026-12-11",
-      "note": "Act metadata only: entry into force, end of validity, in-force flag, repealed by. No text was read to date a row."
+      "note": "Act metadata: entry into force, end of validity, in-force flag, repealed by. In 34 rows the end comes from the repealing article instead, and in 1 a reading of it takes Cellar's end away; an AI model read them (basis reading)."
     },
     {
       "name": "The run these rows come from",
