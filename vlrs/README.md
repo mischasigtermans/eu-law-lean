@@ -4,10 +4,10 @@
 
 | List | Rows | Ended after S | Ended before S | Ended on S | Undetermined |
 |---|---:|---:|---:|---:|---:|
-| Domain lists (`Data/{Digital,Consumer,Transport,Agriculture}.lean`) | 223 | 170 | 23 | 1 | 29 |
+| Domain lists (`Data/{Digital,Consumer,Transport,Agriculture}.lean`) | 223 | 176 | 23 | 1 | 23 |
 | Bulk list (`Data/All.lean`) | 448 | 370 | 62 | 2 | 14 |
 | Class A, from `reports/2026-12-all-eu-law-dangling-references-preliminary.md` | 20 | 16 | 3 | 0 | 1 |
-| All | 691 | 556 | 88 | 3 | 44 |
+| All | 691 | 562 | 88 | 3 | 38 |
 
 ## Where the rows come from
 
@@ -19,8 +19,8 @@ They come from a recheck run of these lists at `1a04dd4`, published at [checkabl
 - The level is the act, not the unit: S and the end are the acts' own dates.
 - S is the earliest day Cellar lists as entry into force of the source act on or after the act's own date: its document date and the date its title prints. Cellar lists application dates and placeholders such as 1002-02-02 under the same property, and these can fall before the act itself.
 - Where Cellar states more than one end for the target act, the row takes none of them unless the repealing article settles which holds.
-- Every result is mechanical, except 17 rows where the end comes from the repealing article, quoted in the row (`basis` `reading`). An AI model read those articles, and the clauses behind `carried_over_basis` `reading`; no person read or checked them. The class A rows have `asserted` `reader`, because the report states them in prose.
-- The 44 undetermined rows have no `resolution`. `eu_undetermined` says why: Cellar states several ends that give different cases (33), S is unknown (9: the act as adopted doesn't name the target in 7, and Cellar lists no entry into force on or after the act's own date in 2), or Cellar flags the target not in force with no end (2). VLRS has no reason code for these yet.
+- Every result is mechanical, except 31 rows where the end comes from the repealing article, quoted in the row (`basis` `reading`). An AI model read those articles, and the clauses behind `carried_over_basis` `reading`; no person read or checked them. The class A rows have `asserted` `reader`, because the report states them in prose.
+- The 38 undetermined rows have no `resolution`. `eu_undetermined` says why: Cellar states several ends that give different cases (27), S is unknown (9: the act as adopted doesn't name the target in 7, and Cellar lists no entry into force on or after the act's own date in 2), or Cellar flags the target not in force with no end (2). VLRS has no reason code for these yet.
 - `carried_over` says whether a clause on the repeal chain carries the reference to an act in force (`yes`, `no` or `unread`), with the clause's act and article where one was found.
 - `controls/seeded.jsonl` and `results/references.jsonl` are empty: `check law` reads both and fails when one is missing, and this run has no seeded controls.
 
